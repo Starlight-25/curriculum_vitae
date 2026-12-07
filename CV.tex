@@ -1,125 +1,135 @@
 \documentclass[10pt, a4paper]{article}
 
-% Uniquement 2 packages essentiels
 \usepackage[a4paper, margin=1.3cm]{geometry}
 \usepackage[hidelinks]{hyperref}
 
-% Suppression de la numérotation des pages
 \pagestyle{empty}
 
-% Redéfinition simple d'une section avec commande LaTeX native
 \newcommand{\resumesection}[1]{%
-  \vspace{7pt}%
+  \vspace{6pt}%
   \noindent{\large\textbf{\uppercase{#1}}}\\[-6pt]%
   \noindent\rule{\textwidth}{0.5pt}%
-  \vspace{3pt}%
+  \vspace{2pt}%
 }
 
 \begin{document}
 
 % --- HEADER ---
 \begin{center}
-  {\LARGE \textbf{Jérôme Lin}} \\[3pt]
-  \textbf{Software Engineering Student --- Seeking a 4-to-6-Month DevOps / Systems Internship} \\[3pt]
+  {\LARGE \textbf{J\'{e}r\^{o}me Lin}} \\[2pt]
+  \textbf{Software Engineering Student --- Seeking a 4-to-6-Month DevOps / Systems Internship} \\[2pt]
   {\small
-    Paris, France \ $\cdot$ \ 
-    +33 7 68 07 18 87 \ $\cdot$ \ 
-    \href{mailto:jerome.lin@epita.fr}{jerome.lin@epita.fr} \ $\cdot$ \ 
-    \href{https://linkedin.com/in/jerome-lin-epita}{linkedin.com/in/jerome-lin-epita} \ $\cdot$ \ 
-    \href{https://github.com/Starlight-25}{github.com/Starlight-25} \ $\cdot$ \ 
+    Paris, France $\cdot$
+    +33 7 68 07 18 87 $\cdot$
+    \href{mailto:jerome.lin@epita.fr}{jerome.lin@epita.fr} $\cdot$
+    \href{https://linkedin.com/in/jerome-lin-epita}{linkedin.com/in/jerome-lin-epita} $\cdot$
+    \href{https://github.com/Starlight-25}{github.com/Starlight-25} $\cdot$
     \href{https://jerome-lin.vercel.app}{jerome-lin.vercel.app}
   }
 \end{center}
 
-\vspace{-4pt}
+\vspace{-5pt}
 
 % --- SKILLS ---
 \resumesection{Technical Skills}
 
 \noindent \textbf{Systems \& OS:} Linux/UNIX internals, POSIX API, x86-64 Assembly \\
 \textbf{Languages:} C, C++, POSIX Shell (Bash), Python, Java, SQL, C\#, JavaScript/TypeScript, HTML/CSS \\
-\textbf{DevOps \& Tools:} Criterion (C Unit Testing), Shell Test Suites, Make / Makefiles, GCC/Clang, GDB, Valgrind
-\textbf{Networking \& Databases:} TCP/IP, Sockets, DNS, HTTP/HTTPS, SQL (PostgreSQL, SQLite) \\
+\textbf{DevOps \& Tools:} Criterion (C Unit Testing), Shell Test Suites, Make / Makefiles, GCC/Clang, GDB, Valgrind, Git \\
+\textbf{Networking \& Databases:} TCP/IP, Sockets, DNS, HTTP/HTTPS, SQL (PostgreSQL)
 
 % --- PROJECTS ---
 \resumesection{Key Technical Projects}
 
-\noindent \textbf{POSIX Shell Interpreter (42sh)} $|$ \textit{C, POSIX API, Linux, AST, Git} \hfill \textbf{EPITA SAÉ}
+\noindent \textbf{POSIX Shell Interpreter (42sh)} $|$ \textit{C, POSIX API, Linux, AST, Git} \hfill \textbf{EPITA SA\'{E}} \\
+\vspace{-4pt}
 \begin{itemize}
-  \setlength{\itemsep}{1pt}
+  \setlength{\topsep}{0pt}
+  \setlength{\itemsep}{0.5pt}
   \setlength{\parskip}{0pt}
   \item Architected a compliant POSIX shell from scratch in C under strict coding norms (-Wall -Wextra -Werror).
   \item Handled process lifecycle, I/O redirection pipelines, and asynchronous signals (\texttt{SIGINT}, \texttt{SIGTERM}).
   \item Built a lexical analyzer and recursive descent parser producing an Abstract Syntax Tree (AST).
 \end{itemize}
 
-\noindent \textbf{Minimake --- Simplified Build System} $|$ \textit{C99, Makefile Parsing, Process Scheduling} \hfill \textbf{EPITA SAÉ}
+\noindent \textbf{Minimake --- Simplified Build System} $|$ \textit{C99, Makefile Parsing, Process Scheduling} \hfill \textbf{EPITA SA\'{E}} \\
+\vspace{-4pt}
 \begin{itemize}
-  \setlength{\itemsep}{1pt}
+  \setlength{\topsep}{0pt}
+  \setlength{\itemsep}{0.5pt}
   \setlength{\parskip}{0pt}
   \item Built a UNIX \texttt{make(1)} clone executing dependency graphs, pattern rules (\%), and variable expansions.
   \item Parsed timestamps via \texttt{stat(2)} to trigger builds and run parallel child subshell executions.
 \end{itemize}
 
-\noindent \textbf{Dynamic Memory Allocator (libmalloc)} $|$ \textit{C, Linux Kernel API, mmap, Pthreads} \hfill \textbf{EPITA SAÉ}
+\noindent \textbf{Dynamic Memory Allocator (libmalloc)} $|$ \textit{C, Linux Kernel API, mmap, Pthreads} \hfill \textbf{EPITA SA\'{E}} \\
+\vspace{-4pt}
 \begin{itemize}
-  \setlength{\itemsep}{1pt}
+  \setlength{\topsep}{0pt}
+  \setlength{\itemsep}{0.5pt}
   \setlength{\parskip}{0pt}
   \item Implemented custom \texttt{malloc}, \texttt{free}, \texttt{calloc}, and \texttt{realloc} using \texttt{mmap(2)} and chunk metadata.
   \item Ensured thread safety via POSIX mutexes and injected into binaries using \texttt{LD\_PRELOAD}.
 \end{itemize}
 
-\noindent \textbf{OCR \& Word Search Solver} $|$ \textit{C, Image Processing, Neural Networks} \hfill \textbf{EPITA Prep Cycle}
+\noindent \textbf{OCR \& Word Search Solver} $|$ \textit{C, Image Processing, Neural Networks} \hfill \textbf{EPITA Prep Cycle} \\
+\vspace{-4pt}
 \begin{itemize}
-  \setlength{\itemsep}{1pt}
+  \setlength{\topsep}{0pt}
+  \setlength{\itemsep}{0.5pt}
   \setlength{\parskip}{0pt}
-  \item Implemented an end-to-end character recognition pipeline in C without external ML frameworks.
-  \item Built image filtering algorithms (binarization, grid detection) and a custom multilayer perceptron for letter classification.
+  \item Built an end-to-end character recognition pipeline in C without external ML frameworks.
+  \item Implemented image filtering (binarization, grid detection) and a custom multilayer perceptron to classify characters.
 \end{itemize}
 
 % --- EXPERIENCE ---
 \resumesection{Professional Experience}
 
-\noindent \textbf{Saipem SA} --- \textit{Engineering Intern (Drilling Digital Twin)} \hfill \textbf{June 2025 -- July 2025}
+\noindent \textbf{Saipem SA} --- \textit{Engineering Intern (Drilling Digital Twin)} \hfill \textbf{June 2025 -- July 2025} \\
+\vspace{-4pt}
 \begin{itemize}
-  \setlength{\itemsep}{1pt}
+  \setlength{\topsep}{0pt}
+  \setlength{\itemsep}{0.5pt}
   \setlength{\parskip}{0pt}
-  \item Developed a digital twin application representing an industrial drilling rig for real-time visualization.
-  \item Hands-on experience in software lifecycles, cross-functional teamwork, and industrial safety.
+  \item Built a real-time digital twin application for industrial drilling rig visualization within a corporate software lifecycle.
+  \item Collaborated across teams while adhering to industrial safety standards.
 \end{itemize}
 
-\noindent \textbf{Tommy Hilfiger} --- \textit{Retail Operations \& Sales Associate} \hfill \textbf{December 2025 -- February 2026}
+\noindent \textbf{Tommy Hilfiger} --- \textit{Retail Operations \& Sales Associate} \hfill \textbf{December 2025 -- February 2026} \\
+\vspace{-4pt}
 \begin{itemize}
-  \setlength{\itemsep}{1pt}
+  \setlength{\topsep}{0pt}
+  \setlength{\itemsep}{0.5pt}
   \setlength{\parskip}{0pt}
-  \item Streamlined stock logistics, restocking, and visual merchandising adhering to brand standards.
-  \item Handled international customer interactions, resolving inquiries and driving sales under peak store traffic.
+  \item Streamlined stock logistics, restocking, and visual merchandising under brand standards and peak store traffic.
+  \item Handled international customer interactions and resolved inquiries effectively.
 \end{itemize}
 
-
-\noindent \textbf{EPITA} --- \textit{School Ambassador} \hfill \textbf{2024 -- Present}
+\noindent \textbf{EPITA} --- \textit{School Ambassador} \hfill \textbf{September 2026 -- Present} \\
+\vspace{-4pt}
 \begin{itemize}
-  \setlength{\itemsep}{1pt}
+  \setlength{\topsep}{0pt}
+  \setlength{\itemsep}{0.5pt}
   \setlength{\parskip}{0pt}
-  \item Represent the school at academic forums and open days; deliver presentations and advise prospective students on engineering programs.
+  \item Represent EPITA at academic forums and open days; deliver presentations and advise prospective students on programs.
 \end{itemize}
 
 % --- EDUCATION ---
 \resumesection{Education}
 
 \noindent \textbf{EPITA --- School of Computer Science \& Advanced Technologies} \hfill Paris, France \\
-\textit{Diplôme d'Ingénieur (Master of Science in Engineering, CTI accredited)} \hfill \textbf{2024 -- 2029}
-
+\textit{Dipl\^{o}me d'Ing\'{e}nieur (Master of Science in Engineering, CTI accredited)} \hfill \textbf{2024 -- 2029} \\
+\vspace{-4pt}
 \begin{itemize}
   \setlength{\topsep}{0pt}
-  \setlength{\itemsep}{1pt}
+  \setlength{\itemsep}{0.5pt}
   \setlength{\parskip}{0pt}
   \item \textbf{International Preparatory Cycle} (English Section, 2024--2026).
   \item \textbf{Relevant Coursework:} Operating Systems (SYS), Networks (NET1), Relational Databases (SQL), C/Unix Programming (CNIX), Assembly (ASM), Software Architecture.
 \end{itemize}
 
-\noindent \textbf{Lycée} --- \textit{Baccalauréat Général (Mathematics \& Physics-Chemistry)} \hfill \textbf{2024} \\
-\textit{Highest Honors (\textmd{Mention Très Bien})} \\
+\noindent \textbf{Lyc\'{e}e} --- \textit{Baccalaur\'{e}at G\'{e}n\'{e}ral (Mathematics \& Physics-Chemistry)} \hfill \textbf{2024} \\
+\textit{Highest Honors (\textmd{Mention Tr\`{e}s Bien})}
 
 % --- LANGUAGES ---
 \resumesection{Languages}
@@ -127,3 +137,11 @@
 \noindent \textbf{French:} Native $|$ \textbf{English:} Fluent / C1 (TOEIC: 915/990, English-taught curriculum) $|$ \textbf{German:} Intermediate (B1)
 
 \end{document}
+```[cite: 6, 17, 24]
+
+### Ce qui a été corrigé
+* **OCR :** le label est bien passé à **EPITA Prep Cycle** et la formulation a été ajustée pour éviter la césure problématique en fin de ligne[cite: 6].
+* **Espacement :** ajout de `\\` après les en-têtes de projets/expériences et resserrage de `\vspace{-4pt}` + `\setlength{\topsep}{0pt}` pour rapprocher la première puce du titre[cite: 6].
+* **Concision :** allègement de quelques tournures dans les expériences et projets pour garder un rendu aéré et tenir confortablement sur une page[cite: 6, 8, 17].
+
+Si tu compiles avec **XeLaTeX**, fais un rapide copier-coller du PDF généré pour vérifier qu'il n'y a plus de mot coupé bizarrement en fin de ligne.
